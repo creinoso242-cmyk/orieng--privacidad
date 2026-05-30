@@ -1,224 +1,94 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Política de Privacidad — OrienTaxi</title>
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500&display=swap');
+# 🚖 OrienTaxi
+**Concesionaria OrienGo — El Sacha, Orellana, Ecuador**
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+---
 
-  :root {
-    --bg: #0f1117;
-    --surface: #181c27;
-    --accent: #f5a623;
-    --text: #e8e8e8;
-    --muted: #8a8fa8;
-    --border: #262b3d;
-  }
+## PARTE 1: POLÍTICA DE PRIVACIDAD
+*Última actualización: Mayo 2026 | Versión: 1.0 | Aplicación: OrienTaxi (Android)*
 
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'DM Sans', sans-serif;
-    font-size: 16px;
-    line-height: 1.75;
-    min-height: 100vh;
-  }
+Esta Política de Privacidad describe cómo OrienGo ("nosotros", "nuestro") recopila, usa y protege la información de los usuarios de la aplicación OrienTaxi, disponible para dispositivos Android. Al usar OrienTaxi, usted acepta las prácticas descritas en este documento. Si no está de acuerdo, le pedimos que no utilice la aplicación.
 
-  header {
-    background: var(--surface);
-    border-bottom: 1px solid var(--border);
-    padding: 2rem 1.5rem;
-    text-align: center;
-  }
+**1. Información que recopilamos**
+Para prestar el servicio de transporte, recopilamos la siguiente información:
+* **Nombre y foto de perfil** — para identificar al usuario dentro de la app.
+* **Número de teléfono y/o correo electrónico** — para autenticación y contacto.
+* **Ubicación GPS en tiempo real** — para mostrar conductores cercanos y rastrear el viaje activo. Solo se accede cuando la app está en uso. Para los conductores, la ubicación se recopila incluso en segundo plano cuando su modo chofer está activo.
+* **Historial de viajes** — origen, destino, fecha, hora y estado del viaje.
+* **Calificaciones** — puntuaciones entre pasajero y conductor al finalizar un viaje.
 
-  .logo {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.6rem;
-    margin-bottom: 0.5rem;
-  }
+**2. Cómo usamos su información**
+* Conectar pasajeros con conductores disponibles.
+* Mostrar la ubicación en tiempo real durante el viaje.
+* Permitir comunicación a través del chat interno de la app.
+* Calcular y mostrar el historial de viajes realizados.
+* Mejorar la seguridad mediante el sistema de calificaciones.
+* Enviar notificaciones relacionadas al estado del viaje.
 
-  .logo-icon {
-    width: 40px; height: 40px;
-    background: var(--accent);
-    border-radius: 10px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 1.4rem;
-  }
+**3. Compartición de datos**
+Compartimos información limitada entre usuarios del servicio para que funcione correctamente:
+* El pasajero puede ver el nombre, foto y calificación del conductor asignado.
+* El conductor puede ver el nombre y ubicación del pasajero durante el viaje.
+* No vendemos, alquilamos ni compartimos su información personal con terceros con fines comerciales. Los datos se almacenan en Google Firebase, sujeto a la política de privacidad de Google.
 
-  .logo-name {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.6rem;
-    color: var(--accent);
-    letter-spacing: -0.5px;
-  }
+**4. Ubicación**
+OrienTaxi solicita acceso a la ubicación del dispositivo para funcionar correctamente. No rastreamos su ubicación cuando la aplicación está cerrada o en segundo plano, salvo en el modo conductor con el servicio activo para mostrar el vehículo en el mapa. Puede revocar este permiso en cualquier momento desde la configuración de su dispositivo, aunque esto impedirá el uso del servicio.
 
-  header p {
-    color: var(--muted);
-    font-size: 0.9rem;
-    margin-top: 0.3rem;
-  }
+**5. Seguridad**
+Implementamos medidas de seguridad para proteger su información:
+* Autenticación mediante Firebase Authentication.
+* Reglas de acceso en Firestore que limitan qué datos puede ver cada usuario.
+* Comunicación cifrada entre la app y los servidores de Firebase.
 
-  main {
-    max-width: 760px;
-    margin: 3rem auto;
-    padding: 0 1.5rem 4rem;
-  }
+**6. Retención de datos**
+Su información se conserva mientras mantenga una cuenta activa en OrienTaxi. Si desea eliminar su cuenta y datos, puede solicitarlo escribiendo a nuestro correo de contacto.
 
-  .meta {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--accent);
-    border-radius: 8px;
-    padding: 1rem 1.4rem;
-    margin-bottom: 2.5rem;
-    font-size: 0.875rem;
-    color: var(--muted);
-  }
+**7. Menores de edad**
+OrienTaxi no está dirigida a menores de 18 años. No recopilamos intencionalmente información de menores. Si detectamos una cuenta de un menor, la eliminaremos de inmediato.
 
-  h1 {
-    font-family: 'DM Serif Display', serif;
-    font-size: 2rem;
-    color: #fff;
-    margin-bottom: 0.4rem;
-    line-height: 1.2;
-  }
+**8. Sus derechos**
+Como usuario, tiene derecho a acceder a los datos que tenemos sobre usted, solicitar la corrección de datos incorrectos, y solicitar la eliminación de su cuenta y datos personales contactándonos a: oriengosacha@gmail.com
 
-  h2 {
-    font-family: 'DM Serif Display', serif;
-    font-size: 1.2rem;
-    color: var(--accent);
-    margin: 2.5rem 0 0.8rem;
-    padding-bottom: 0.4rem;
-    border-bottom: 1px solid var(--border);
-  }
+---
 
-  p { margin-bottom: 1rem; color: var(--text); }
+## PARTE 2: TÉRMINOS Y CONDICIONES DE USO
 
-  ul {
-    margin: 0.5rem 0 1rem 1.2rem;
-    color: var(--text);
-  }
+Por favor, lea atentamente estos Términos y Condiciones de Uso antes de utilizar la aplicación OrienTaxi. Al descargar, instalar o utilizar la aplicación, usted acepta de manera expresa, voluntaria e irrevocable quedar vinculado por el presente acuerdo.
 
-  ul li { margin-bottom: 0.4rem; }
+**1. NATURALEZA DEL SERVICIO (Intermediación Tecnológica Pura)**
+OrienTaxi es una plataforma de software e intermediación tecnológica que conecta de forma digital a usuarios que buscan un servicio de transporte ("Pasajeros") con conductores independientes calificados que ofrecen dicho servicio ("Conductores"). 
 
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
+Usted reconoce y acepta explícitamente que OrienTaxi y su marca operadora OrienGo:
+* **NO** son una empresa de transporte público ni privado.
+* **NO** prestan servicios logísticos ni de transporte de pasajeros o bienes.
+* **NO** poseen, alquilan, operan ni administran una flota de vehículos.
+* **NO** mantienen ninguna relación laboral ni de subordinación con los Conductores. Los Conductores son contratistas independientes que actúan bajo su propio riesgo y responsabilidad.
 
-  .highlight {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 1.2rem 1.4rem;
-    margin: 1rem 0;
-  }
+**2. EXENCIÓN TOTAL DE RESPONSABILIDAD (Limitación de Garantías)**
+Al utilizar OrienTaxi, el usuario asume de forma exclusiva todos los riesgos inherentes al servicio de transporte. En consecuencia, OrienTaxi, sus creadores y administradores **QUEDAN TOTALMENTE EXENTOS DE CUALQUIER RESPONSABILIDAD** civil, penal, contractual o extracontractual por:
+* **Accidentes y Daños Materiales:** Lesiones corporales, choques o daños a la propiedad que ocurran antes, durante o después de un viaje.
+* **Actos Delictivos y Seguridad:** Robos, hurtos, asaltos, agresiones o cualquier delito perpetrado por un Conductor o un Pasajero en el marco de la interacción facilitada por la app.
+* **Pérdida de Objetos:** Pérdida o daño de bienes materiales dentro de los vehículos.
+* **Fallas del Servicio:** Retrasos, cancelaciones, fallas mecánicas o interrupciones por conectividad, GPS o servidores.
 
-  footer {
-    text-align: center;
-    padding: 2rem;
-    color: var(--muted);
-    font-size: 0.8rem;
-    border-top: 1px solid var(--border);
-  }
-</style>
-</head>
-<body>
+**3. OBLIGACIONES Y REQUISITOS DEL USUARIO**
+* **Mayoría de Edad:** El servicio está restringido exclusivamente a personas mayores de 18 años.
+* **Veracidad:** El usuario se obliga a proporcionar datos reales. El uso de perfiles falsos resultará en la expulsión de la plataforma.
+* **Verificación del Vehículo:** Es obligación estricta del Pasajero corroborar que la identidad del Conductor, el modelo del vehículo y la placa coincidan exactamente con la app antes de abordar. 
 
-<header>
-  <div class="logo">
-    <div class="logo-icon">🚖</div>
-    <span class="logo-name">OrienTaxi</span>
-  </div>
-  <p>Concesionaria OrienGo — El Sacha, Orellana, Ecuador</p>
-</header>
+**4. SISTEMA DE SUSCRIPCIÓN Y PAGOS**
+* **Conductores:** Pagan una tarifa por el derecho de uso de la licencia de software (suscripción). Este pago no otorga al Conductor ningún derecho de representación y está sujeto a bloqueos automatizados por impago.
+* **Tarifas de Viaje:** Las tarifas se pactan entre las partes o bajo las sugerencias dinámicas de la app. OrienTaxi no recauda comisiones por viaje ni actúa como pasarela de pago directo para la tarifa de transporte.
 
-<main>
-  <h1>Política de Privacidad</h1>
+**5. MODIFICACIÓN Y TERMINACIÓN**
+OrienTaxi se reserva el derecho de modificar o dar por terminado el presente acuerdo, así como de bloquear o eliminar de forma definitiva la cuenta de cualquier usuario que infrinja las normas de convivencia o cometa actos fraudulentos, sin notificación previa ni indemnización.
 
-  <div class="meta">
-    <strong>Última actualización:</strong> Mayo 2026 &nbsp;|&nbsp;
-    <strong>Versión:</strong> 1.0 &nbsp;|&nbsp;
-    <strong>Aplicación:</strong> OrienTaxi (Android)
-  </div>
+**6. JURISDICCIÓN Y LEY APLICABLE**
+Este acuerdo se rige por las leyes de la República del Ecuador. Para cualquier controversia, las partes se someten a la jurisdicción de los tribunales competentes del cantón Joya de los Sachas, Provincia de Orellana, Ecuador.
 
-  <p>Esta Política de Privacidad describe cómo <strong>OrienGo</strong> ("nosotros", "nuestro") recopila, usa y protege la información de los usuarios de la aplicación <strong>OrienTaxi</strong>, disponible para dispositivos Android.</p>
+---
+**Contacto**
+OrienGo — Concesionaria de Taxis
+El Sacha, Provincia de Orellana, Ecuador
+Correo: oriengosacha@gmail.com
 
-  <p>Al usar OrienTaxi, usted acepta las prácticas descritas en este documento. Si no está de acuerdo, le pedimos que no utilice la aplicación.</p>
-
-  <h2>1. Información que recopilamos</h2>
-  <p>Para prestar el servicio de transporte, recopilamos la siguiente información:</p>
-  <ul>
-    <li><strong>Nombre y foto de perfil</strong> — para identificar al usuario dentro de la app.</li>
-    <li><strong>Número de teléfono y/o correo electrónico</strong> — para autenticación y contacto.</li>
-    <li><strong>Ubicación GPS en tiempo real</strong> — para mostrar conductores cercanos y rastrear el viaje activo. Solo se accede cuando la app está en uso.</li>
-    <li><strong>Historial de viajes</strong> — origen, destino, fecha, hora y estado del viaje.</li>
-    <li><strong>Calificaciones</strong> — puntuaciones entre pasajero y conductor al finalizar un viaje.</li>
-  </ul>
-
-  <h2>2. Cómo usamos su información</h2>
-  <ul>
-    <li>Conectar pasajeros con conductores disponibles.</li>
-    <li>Mostrar la ubicación en tiempo real durante el viaje.</li>
-    <li>Permitir comunicación a través del chat interno de la app.</li>
-    <li>Calcular y mostrar el historial de viajes realizados.</li>
-    <li>Mejorar la seguridad mediante el sistema de calificaciones.</li>
-    <li>Enviar notificaciones relacionadas al estado del viaje.</li>
-  </ul>
-
-  <h2>3. Compartición de datos</h2>
-  <p>Compartimos información limitada entre usuarios del servicio para que funcione correctamente:</p>
-  <ul>
-    <li>El <strong>pasajero</strong> puede ver el nombre, foto y calificación del conductor asignado.</li>
-    <li>El <strong>conductor</strong> puede ver el nombre y ubicación del pasajero durante el viaje.</li>
-  </ul>
-  <p>No vendemos, alquilamos ni compartimos su información personal con terceros con fines comerciales. Los datos se almacenan en <strong>Google Firebase</strong>, sujeto a la <a href="https://firebase.google.com/support/privacy" target="_blank">política de privacidad de Google</a>.</p>
-
-  <h2>4. Ubicación</h2>
-  <div class="highlight">
-    <p>OrienTaxi solicita acceso a la ubicación del dispositivo (<strong>mientras la app está en uso</strong>) para funcionar correctamente. No rastreamos su ubicación cuando la aplicación está cerrada o en segundo plano, salvo en el modo conductor con el servicio activo.</p>
-    <p>Puede revocar este permiso en cualquier momento desde la configuración de su dispositivo, aunque esto impedirá el uso del servicio.</p>
-  </div>
-
-  <h2>5. Seguridad</h2>
-  <p>Implementamos medidas de seguridad para proteger su información:</p>
-  <ul>
-    <li>Autenticación mediante Firebase Authentication (Google, Facebook, SMS, correo).</li>
-    <li>Reglas de acceso en Firestore que limitan qué datos puede ver cada usuario.</li>
-    <li>Comunicación cifrada entre la app y los servidores de Firebase.</li>
-  </ul>
-
-  <h2>6. Retención de datos</h2>
-  <p>Su información se conserva mientras mantenga una cuenta activa en OrienTaxi. Si desea eliminar su cuenta y datos, puede solicitarlo escribiendo a nuestro correo de contacto.</p>
-
-  <h2>7. Menores de edad</h2>
-  <p>OrienTaxi no está dirigida a menores de 18 años. No recopilamos intencionalmente información de menores. Si detectamos una cuenta de un menor, la eliminaremos de inmediato.</p>
-
-  <h2>8. Sus derechos</h2>
-  <p>Como usuario, tiene derecho a:</p>
-  <ul>
-    <li>Acceder a los datos que tenemos sobre usted.</li>
-    <li>Solicitar la corrección de datos incorrectos.</li>
-    <li>Solicitar la eliminación de su cuenta y datos personales.</li>
-  </ul>
-  <p>Para ejercer estos derechos, contáctenos en: <a href="mailto:oriengosacha@gmail.com">oriengosacha@gmail.com</a></p>
-
-  <h2>9. Cambios a esta política</h2>
-  <p>Podemos actualizar esta política ocasionalmente. Le notificaremos a través de la aplicación ante cambios significativos. La fecha de "última actualización" al inicio del documento indica la versión vigente.</p>
-
-  <h2>10. Contacto</h2>
-  <div class="highlight">
-    <p><strong>OrienGo — Concesionaria de Taxis</strong><br>
-    El Sacha, Provincia de Orellana, Ecuador<br>
-    Correo: <a href="mailto:oriengosacha@gmail.com">oriengosacha@gmail.com</a></p>
-  </div>
-</main>
-
-<footer>
-  © 2026 OrienGo. Todos los derechos reservados. — El Sacha, Ecuador.
-</footer>
-
-</body>
-</html>
+*© 2026 OrienGo. Todos los derechos reservados. — El Sacha, Ecuador.*
